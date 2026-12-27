@@ -1,0 +1,9 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env*
+run.json
+*.log
+.DS_Store
+session.json

@@ -1,0 +1,905 @@
+{
+  "network": "Stable Studionet",
+  "chain": 61999,
+  "sourceSha256": "5ed0eac5185fb69dfcf4be06dbe1f3e99af649c9e8685474b07684670795f592",
+  "transactions": [
+    {
+      "method": "deploy",
+      "args": [],
+      "actor": "0x9dD3EDbe9ac4665Ca3ddEaF051dFB60770ec9928",
+      "hash": "0x5d5cd1530662169573a8eaceb01e39145d67874db57b0232268d934728b3bd52",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "method": "file",
+      "args": [
+        2023030413,
+        "held",
+        8477493
+      ],
+      "actor": "0x9dD3EDbe9ac4665Ca3ddEaF051dFB60770ec9928",
+      "hash": "0x86d4358a72b68c000fd8be12863d6452bcfa96a479cbd1db3b7ad11b770c469b",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "method": "dispute",
+      "args": [
+        1,
+        8475765
+      ],
+      "actor": "0x26dc1ec26124990c306240Ba34e595872950af33",
+      "hash": "0x8b087285add5f21a176d275de14dd11138eecf931771121b58a2e7f494fb4c98",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "method": "ratify",
+      "args": [
+        1,
+        1
+      ],
+      "actor": "0x9dD3EDbe9ac4665Ca3ddEaF051dFB60770ec9928",
+      "hash": "0x33812512e2f2642c33bb90864705ea60695d95fdf06fa9bbf447583631e3aff6",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      }
+    },
+    {
+      "method": "file",
+      "args": [
+        2023030413,
+        "margin",
+        8477493
+      ],
+      "actor": "0x26dc1ec26124990c306240Ba34e595872950af33",
+      "hash": "0x49049d02996d19f5a0618e521d624e91b98f9bd359e6c0e2b4d6226303e125bf",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "method": "dispute",
+      "args": [
+        2,
+        8475765
+      ],
+      "actor": "0x9dD3EDbe9ac4665Ca3ddEaF051dFB60770ec9928",
+      "hash": "0x312e64a61668f6a7b34cb4e92ef77686a446f116d60fa8e595dcd71900b19006",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "method": "ratify",
+      "args": [
+        2,
+        1
+      ],
+      "actor": "0x26dc1ec26124990c306240Ba34e595872950af33",
+      "hash": "0xf1dbdfbf5d4016eea0b3a13c9e09e7f151812c7a390294ec84c77f02cad8ff58",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "method": "file",
+      "args": [
+        2023030417,
+        "held",
+        8477406
+      ],
+      "actor": "0x9dD3EDbe9ac4665Ca3ddEaF051dFB60770ec9928",
+      "hash": "0x47a9d4d86e719e78e258b34ed34cd91582afbdba6e7ef35203fbfc6ab0743dd0",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      }
+    }
+  ],
+  "records": [
+    {
+      "id": 1,
+      "state": {
+        "game": 2023030413,
+        "rule": "held",
+        "author": "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928",
+        "parties": [
+          "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928"
+        ],
+        "claims": [
+          8477493
+        ],
+        "state": "OPEN",
+        "history": []
+      }
+    },
+    {
+      "id": 1,
+      "state": {
+        "game": 2023030413,
+        "rule": "held",
+        "author": "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928",
+        "parties": [
+          "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928",
+          "0x26dc1ec26124990c306240ba34e595872950af33"
+        ],
+        "claims": [
+          8477493,
+          8475765
+        ],
+        "state": "RULED",
+        "history": [
+          {
+            "date": "2024-06-13",
+            "teams": [
+              "FLA",
+              "EDM"
+            ],
+            "score": [
+              4,
+              3
+            ],
+            "goals": [
+              [
+                1,
+                "18:58",
+                0,
+                8477933,
+                1,
+                0
+              ],
+              [
+                2,
+                "01:49",
+                1,
+                8477998,
+                1,
+                1
+              ],
+              [
+                2,
+                "09:12",
+                0,
+                8475765,
+                2,
+                1
+              ],
+              [
+                2,
+                "13:57",
+                0,
+                8477935,
+                3,
+                1
+              ],
+              [
+                2,
+                "15:31",
+                0,
+                8477493,
+                4,
+                1
+              ],
+              [
+                3,
+                "06:02",
+                1,
+                8481598,
+                4,
+                2
+              ],
+              [
+                3,
+                "14:43",
+                1,
+                8480802,
+                4,
+                3
+              ]
+            ],
+            "box": [
+              "2024-06-13",
+              [
+                "FLA",
+                "EDM"
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "scorers": [
+              [
+                0,
+                8475765,
+                1
+              ],
+              [
+                0,
+                8477493,
+                1
+              ],
+              [
+                0,
+                8477933,
+                1
+              ],
+              [
+                0,
+                8477935,
+                1
+              ],
+              [
+                1,
+                8477998,
+                1
+              ],
+              [
+                1,
+                8480802,
+                1
+              ],
+              [
+                1,
+                8481598,
+                1
+              ]
+            ],
+            "status": "VERIFIED",
+            "held": 2,
+            "margin": 4
+          }
+        ],
+        "winner": "0x26dc1ec26124990c306240ba34e595872950af33",
+        "scorer": 8475765
+      }
+    },
+    {
+      "id": 1,
+      "state": {
+        "game": 2023030413,
+        "rule": "held",
+        "author": "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928",
+        "parties": [
+          "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928",
+          "0x26dc1ec26124990c306240ba34e595872950af33"
+        ],
+        "claims": [
+          8477493,
+          8475765
+        ],
+        "state": "AWARDED",
+        "history": [
+          {
+            "date": "2024-06-13",
+            "teams": [
+              "FLA",
+              "EDM"
+            ],
+            "score": [
+              4,
+              3
+            ],
+            "goals": [
+              [
+                1,
+                "18:58",
+                0,
+                8477933,
+                1,
+                0
+              ],
+              [
+                2,
+                "01:49",
+                1,
+                8477998,
+                1,
+                1
+              ],
+              [
+                2,
+                "09:12",
+                0,
+                8475765,
+                2,
+                1
+              ],
+              [
+                2,
+                "13:57",
+                0,
+                8477935,
+                3,
+                1
+              ],
+              [
+                2,
+                "15:31",
+                0,
+                8477493,
+                4,
+                1
+              ],
+              [
+                3,
+                "06:02",
+                1,
+                8481598,
+                4,
+                2
+              ],
+              [
+                3,
+                "14:43",
+                1,
+                8480802,
+                4,
+                3
+              ]
+            ],
+            "box": [
+              "2024-06-13",
+              [
+                "FLA",
+                "EDM"
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "scorers": [
+              [
+                0,
+                8475765,
+                1
+              ],
+              [
+                0,
+                8477493,
+                1
+              ],
+              [
+                0,
+                8477933,
+                1
+              ],
+              [
+                0,
+                8477935,
+                1
+              ],
+              [
+                1,
+                8477998,
+                1
+              ],
+              [
+                1,
+                8480802,
+                1
+              ],
+              [
+                1,
+                8481598,
+                1
+              ]
+            ],
+            "status": "VERIFIED",
+            "held": 2,
+            "margin": 4
+          }
+        ],
+        "winner": "0x26dc1ec26124990c306240ba34e595872950af33",
+        "scorer": 8475765
+      }
+    },
+    {
+      "id": 2,
+      "state": {
+        "game": 2023030413,
+        "rule": "margin",
+        "author": "0x26dc1ec26124990c306240ba34e595872950af33",
+        "parties": [
+          "0x26dc1ec26124990c306240ba34e595872950af33"
+        ],
+        "claims": [
+          8477493
+        ],
+        "state": "OPEN",
+        "history": []
+      }
+    },
+    {
+      "id": 2,
+      "state": {
+        "game": 2023030413,
+        "rule": "margin",
+        "author": "0x26dc1ec26124990c306240ba34e595872950af33",
+        "parties": [
+          "0x26dc1ec26124990c306240ba34e595872950af33",
+          "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928"
+        ],
+        "claims": [
+          8477493,
+          8475765
+        ],
+        "state": "RULED",
+        "history": [
+          {
+            "date": "2024-06-13",
+            "teams": [
+              "FLA",
+              "EDM"
+            ],
+            "score": [
+              4,
+              3
+            ],
+            "goals": [
+              [
+                1,
+                "18:58",
+                0,
+                8477933,
+                1,
+                0
+              ],
+              [
+                2,
+                "01:49",
+                1,
+                8477998,
+                1,
+                1
+              ],
+              [
+                2,
+                "09:12",
+                0,
+                8475765,
+                2,
+                1
+              ],
+              [
+                2,
+                "13:57",
+                0,
+                8477935,
+                3,
+                1
+              ],
+              [
+                2,
+                "15:31",
+                0,
+                8477493,
+                4,
+                1
+              ],
+              [
+                3,
+                "06:02",
+                1,
+                8481598,
+                4,
+                2
+              ],
+              [
+                3,
+                "14:43",
+                1,
+                8480802,
+                4,
+                3
+              ]
+            ],
+            "box": [
+              "2024-06-13",
+              [
+                "FLA",
+                "EDM"
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "scorers": [
+              [
+                0,
+                8475765,
+                1
+              ],
+              [
+                0,
+                8477493,
+                1
+              ],
+              [
+                0,
+                8477933,
+                1
+              ],
+              [
+                0,
+                8477935,
+                1
+              ],
+              [
+                1,
+                8477998,
+                1
+              ],
+              [
+                1,
+                8480802,
+                1
+              ],
+              [
+                1,
+                8481598,
+                1
+              ]
+            ],
+            "status": "VERIFIED",
+            "held": 2,
+            "margin": 4
+          }
+        ],
+        "winner": "0x26dc1ec26124990c306240ba34e595872950af33",
+        "scorer": 8477493
+      }
+    },
+    {
+      "id": 2,
+      "state": {
+        "game": 2023030413,
+        "rule": "margin",
+        "author": "0x26dc1ec26124990c306240ba34e595872950af33",
+        "parties": [
+          "0x26dc1ec26124990c306240ba34e595872950af33",
+          "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928"
+        ],
+        "claims": [
+          8477493,
+          8475765
+        ],
+        "state": "AWARDED",
+        "history": [
+          {
+            "date": "2024-06-13",
+            "teams": [
+              "FLA",
+              "EDM"
+            ],
+            "score": [
+              4,
+              3
+            ],
+            "goals": [
+              [
+                1,
+                "18:58",
+                0,
+                8477933,
+                1,
+                0
+              ],
+              [
+                2,
+                "01:49",
+                1,
+                8477998,
+                1,
+                1
+              ],
+              [
+                2,
+                "09:12",
+                0,
+                8475765,
+                2,
+                1
+              ],
+              [
+                2,
+                "13:57",
+                0,
+                8477935,
+                3,
+                1
+              ],
+              [
+                2,
+                "15:31",
+                0,
+                8477493,
+                4,
+                1
+              ],
+              [
+                3,
+                "06:02",
+                1,
+                8481598,
+                4,
+                2
+              ],
+              [
+                3,
+                "14:43",
+                1,
+                8480802,
+                4,
+                3
+              ]
+            ],
+            "box": [
+              "2024-06-13",
+              [
+                "FLA",
+                "EDM"
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "scorers": [
+              [
+                0,
+                8475765,
+                1
+              ],
+              [
+                0,
+                8477493,
+                1
+              ],
+              [
+                0,
+                8477933,
+                1
+              ],
+              [
+                0,
+                8477935,
+                1
+              ],
+              [
+                1,
+                8477998,
+                1
+              ],
+              [
+                1,
+                8480802,
+                1
+              ],
+              [
+                1,
+                8481598,
+                1
+              ]
+            ],
+            "status": "VERIFIED",
+            "held": 2,
+            "margin": 4
+          }
+        ],
+        "winner": "0x26dc1ec26124990c306240ba34e595872950af33",
+        "scorer": 8477493
+      }
+    },
+    {
+      "id": 3,
+      "state": {
+        "game": 2023030417,
+        "rule": "held",
+        "author": "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928",
+        "parties": [
+          "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928"
+        ],
+        "claims": [
+          8477406
+        ],
+        "state": "OPEN",
+        "history": []
+      }
+    }
+  ],
+  "address": "0x6c42B22Da7054c1B6645C075a87c1CC766496Df4",
+  "browser": {
+    "id": 3,
+    "transactions": [
+      {
+        "actor": "0x38ad94e964840aa66bc931d2b588e56b2e1de4f8",
+        "method": "dispute",
+        "args": [
+          3,
+          8477933
+        ],
+        "hash": "0xa50a73f2dd625abc48a5c27fdfadb82d5b8c1c51635b54eb78e948bbb7abd772",
+        "via": "browser",
+        "status": "FINALIZED",
+        "execution": "FINISHED_WITH_RETURN",
+        "result": 1,
+        "votes": {
+          "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+          "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+          "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+          "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+          "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+        }
+      },
+      {
+        "actor": "0x743e039cf335a1715cb94414fa555577d5fc50c3",
+        "method": "ratify",
+        "args": [
+          3,
+          1
+        ],
+        "hash": "0x70782434d4b844f442edb122d614f273f9ae08931f65b50937a45d24fbaaba5e",
+        "via": "browser",
+        "status": "FINALIZED",
+        "execution": "FINISHED_WITH_RETURN",
+        "result": 1,
+        "votes": {
+          "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+          "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+          "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+          "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+          "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        }
+      }
+    ],
+    "state": {
+      "game": 2023030417,
+      "rule": "held",
+      "author": "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928",
+      "parties": [
+        "0x9dd3edbe9ac4665ca3ddeaf051dfb60770ec9928",
+        "0x38ad94e964840aa66bc931d2b588e56b2e1de4f8"
+      ],
+      "claims": [
+        8477406,
+        8477933
+      ],
+      "state": "AWARDED",
+      "history": [
+        {
+          "date": "2024-06-24",
+          "teams": [
+            "EDM",
+            "FLA"
+          ],
+          "score": [
+            1,
+            2
+          ],
+          "goals": [
+            [
+              1,
+              "04:27",
+              1,
+              8477409,
+              0,
+              1
+            ],
+            [
+              1,
+              "06:44",
+              0,
+              8477406,
+              1,
+              1
+            ],
+            [
+              2,
+              "15:11",
+              1,
+              8477933,
+              1,
+              2
+            ]
+          ],
+          "box": [
+            "2024-06-24",
+            [
+              "EDM",
+              "FLA"
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "scorers": [
+            [
+              0,
+              8477406,
+              1
+            ],
+            [
+              1,
+              8477409,
+              1
+            ],
+            [
+              1,
+              8477933,
+              1
+            ]
+          ],
+          "status": "VERIFIED",
+          "held": 2,
+          "margin": 2
+        }
+      ],
+      "winner": "0x38ad94e964840aa66bc931d2b588e56b2e1de4f8",
+      "scorer": 8477933
+    }
+  }
+}

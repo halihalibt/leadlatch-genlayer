@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#eff3f6" />
+    <link rel="icon" href="./mark.svg" />
+    <title>LeadLatch · Hockey review room</title>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="./"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="42"
+            height="40"
+            viewBox="0 0 46 40"
+          >
+            <path
+              fill="#ff5726"
+              d="M14 2h9L12 25h18l-5 10H0zm14 0h9l-9 19h-9z"
+            />
+            <path d="M28 35l5-10h12l-5 10z" fill="#1f64fd" /></svg
+          >LeadLatch</a
+        >
+        <button id="guide">Rulebook</button>
+        <span class="net">Studionet</span>
+        <button id="wallet">Connect wallet</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="row headline">
+        <div>
+          <div class="tag">
+            <span class="dash"></span>Hockey &nbsp; / &nbsp; Scoring disputes
+          </div>
+          <h1>Review room</h1>
+        </div>
+        <button class="primary" id="new">
+          <i data-lucide="plus"></i>File a claim
+        </button>
+      </div>
+      <div class="row tools">
+        <div class="row">
+          <span class="tag" id="caseNo"></span><span id="flag"></span>
+        </div>
+        <form id="lookup">
+          <button type="button" id="prev" aria-label="Previous">‹</button
+          ><input
+            aria-label="Record number"
+            id="id"
+            type="number"
+            min="1"
+            required
+          /><small id="total"></small><button>Open</button
+          ><button type="button" id="next" aria-label="Next">›</button>
+        </form>
+      </div>
+      <section id="board" aria-live="polite"></section>
+      <dialog id="editor">
+        <form method="dialog">
+          <button class="close" aria-label="Close">×</button>
+        </form>
+        <h2>File a scoring claim</h2>
+        <p>
+          Pick a completed NHL game without a shootout. Commit to one
+          interpretation before a second wallet contests it.
+        </p>
+        <form id="file">
+          <label
+            >Game ID<input
+              required
+              inputmode="numeric"
+              pattern="[0-9]{4}0[23][0-9]{4}"
+              name="game"
+              value="2023030417"
+          /></label>
+          <label
+            >Decision rule<select name="rule">
+              <option value="held">Lasting lead · last tie broken</option>
+              <option value="margin">Winning margin · loser’s score + 1</option>
+            </select></label
+          >
+          <label
+            >Your scorer’s NHL player ID<input
+              required
+              inputmode="numeric"
+              pattern="[1-9][0-9]{6}"
+              name="player"
+              value="8477933"
+              list="players"
+          /></label>
+          <p>
+            Try Game 7 of the 2024 finals. Sam Reinhart is 8477933. Carter
+            Verhaeghe is 8477409. Use two different wallets.
+          </p>
+          <button class="primary">Sign claim</button>
+        </form>
+      </dialog>
+      <datalist id="players"></datalist>
+      <dialog id="help">
+        <form method="dialog">
+          <button class="close" aria-label="Close">×</button>
+        </form>
+        <h2>Which goal decided it?</h2>
+        <p>
+          <b>Lasting lead</b> is the goal immediately after the last tie. The
+          winner never gives the lead back. The initial 0–0 counts.
+        </p>
+        <p>
+          <b>Winning margin</b> is the winner’s goal numbered one more than the
+          losing team’s final score. A later comeback can make this a different
+          goal. Compare cases 1 and 2.
+        </p>
+        <p>
+          One wallet files. A second wallet disputes with a different player.
+          Each validator fetches the NHL scoring sequence and box score. A
+          mismatch holds the case. Anyone can ratify after another read. A
+          correction opens a new revision. Only an unchanged, verified ruling
+          closes the case.
+        </p>
+        <p>
+          Claims are public and carry no monetary prize. Only player IDs settle
+          a dispute. Display names in the sample directory are optional labels.
+        </p>
+      </dialog>
+    </main>
+    <footer class="wrap">
+      <span id="fresh">Saved chain snapshot</span
+      ><button id="refresh">Refresh ↻</button> <span>GenLayer · 61999</span
+      ><a id="contract" target="_blank" rel="noopener"></a>
+    </footer>
+    <dialog id="access">
+      <form method="dialog">
+        <button class="close" aria-label="Close">×</button>
+      </form>
+      <h2>Choose a wallet</h2>
+      <p>
+        Writes are public on GenLayer Stable Studionet. Test GEN only. Never
+        enter a private key here.
+      </p>
+      <button id="injected" class="primary">Use browser wallet</button>
+      <p>
+        A test session requests faucet funds on first use. Its wallet disappears
+        on refresh. Switching accounts also ends a test session.
+      </p>
+      <button id="guest">Start a new test session</button>
+    </dialog>
+    <div id="tx" hidden role="status">
+      <span id="notice"></span>
+      <a id="hash" target="_blank" rel="noopener" hidden></a>
+      <button id="resume" hidden>Resume</button
+      ><button id="dismiss" aria-label="Dismiss">×</button>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
